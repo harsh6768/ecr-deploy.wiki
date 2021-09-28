@@ -8,9 +8,19 @@ docker build -t hypercall:v1 -f docker/production.dockerfile .
 2. -f    :::> provide path from which you wanna build the docker image
 ***
 
+## Check List of Images in Docker 
+
+docker image ls -a
+
+
 ## Run Docker image  as detached mode 
 
 docker run -d hypercall:v1
 
 1. -d   :::> indicated the detach mode 
 2. hypercall:v1   :::> image tag we have provided while building the docker image
+
+
+## Check Docker container 
+
+docker ps ``
