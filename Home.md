@@ -4,6 +4,13 @@ Welcome to the ecr-deploy wiki!
 
 docker build -t hypercall:v1 -f docker/production.dockerfile .
 
-1. -t    >>> indicate tag name (ex. hypercall:v1)
-2. -f    >>> provide path from which you wanna build the docker image
+1. -t    :::> indicate tag name (ex. hypercall:v1)
+2. -f    :::> provide path from which you wanna build the docker image
 ***
+
+## Run Docker image  as detached mode 
+
+docker run -d hypercall:v1
+
+1. -d   :::> indicated the detach mode 
+2. hypercall:v1   :::> image tag we have provided while building the docker image
