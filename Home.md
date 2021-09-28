@@ -1,4 +1,4 @@
-Welcome to the ecr-deploy wiki!
+# Welcome to the ecr-deploy wiki!
 
 ## Build Docker Image 
 
