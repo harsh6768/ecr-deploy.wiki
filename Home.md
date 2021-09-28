@@ -24,3 +24,9 @@ docker run -d hypercall:v1
 ## Check Docker container 
 
 docker ps
+
+## Docker Logs 
+
+docker logs b872d3c9c181 --tail 100 -f
+
+1. b872d3c9c181  ::> container id 
