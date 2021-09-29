@@ -1,14 +1,20 @@
 
 BASE_URL :  EC2_PUBLIC_IP:EXPOSED_PORT
 
+Ex.  http://35.154.116.51:3000
+
 ***
 
 BASE_API_URL : NODE_SERVER_API_URL
+
+Ex. /api/getAll
 
 ***
 
 
 API_URL : BASE_URL + BASE_API_URL 
+
+
 
 
 
