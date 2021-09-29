@@ -15,7 +15,14 @@ docker image ls -a
 
 ## Run Docker image  as detached mode 
 
-docker run -d hypercall:v1
+docker run -d hypercall:v1 ::>> It is not exposing the port that we have mentioned in the dockerfile for build
+
+#### User this detached mode for running the docker image 
+
+docker run -d -p 3000:3000 hypercall:v1
+
+> port_of_server:port_which_exposed_from_docker
+ 
 
 1. -d   :::> indicated the detach mode 
 2. hypercall:v1   :::> image tag we have provided while building the docker image
