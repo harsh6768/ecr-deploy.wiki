@@ -14,7 +14,7 @@ Ex. /api/getAll
 
 API_URL : BASE_URL + BASE_API_URL 
 
-Ex. http://35.154.116.51:3000/api/getAll
+Ex. http://35.154.119.51:3000/api/getAll
 
 
 
